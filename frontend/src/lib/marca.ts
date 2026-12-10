@@ -7,5 +7,5 @@ export const MARCA = {
   correo: "chocofruitdaferson@hotmail.com",
   ciudad: "Quito y los valles",
   /** Respaldo si aún no se cargaron los datos de transferencia en el panel. */
-  transferencia: "Banco Pichincha\nCuenta de ahorros: 2215114990\nTitular: Pablo Castro\nCédula: 1708204324\nCorreo: chocofruitdaferson@hotmail.com",
+  transferencia: "Banco Pichincha\nCuenta de ahorros: 2215114990\nTitular: Pablo Castro\nCorreo: chocofruitdaferson@hotmail.com",
 };
